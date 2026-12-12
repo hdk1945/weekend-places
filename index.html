@@ -5,30 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>주말 어디갈까</title>
 <style>
-  :root { font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #102449; background: #f4f7fc; }
+  :root { font-family: system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #183328; background: #f4f8f5; }
   * { box-sizing: border-box; }
   body { margin: 0; }
   .wrap { width: min(100% - 40px, 1000px); margin-inline: auto; }
-  header { background: linear-gradient(118deg, #092a80, #1859e0); color: white; padding: clamp(56px, 10vw, 112px) 0; }
-  header p { margin: 0 0 12px; color: #dfebff; font-size: clamp(1rem, 2.4vw, 1.25rem); }
+  header { background: linear-gradient(118deg, #14532d, #15763a); color: white; padding: clamp(56px, 10vw, 112px) 0; }
+  header p { margin: 0 0 12px; color: #e4f7e9; font-size: clamp(1rem, 2.4vw, 1.25rem); }
   h1 { font-size: clamp(2.6rem, 8vw, 5.4rem); line-height: 1.1; letter-spacing: -.065em; margin: 0; }
   main { padding-block: 36px 64px; }
   h2 { margin: 0; font-size: 1.45rem; letter-spacing: -.035em; }
   nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-  button { font: inherit; font-weight: 650; color: #143b91; cursor: pointer; background: white; border: 1px solid #ccd9ee; padding: 10px 22px; border-radius: 999px; }
-  button:hover { border-color: #205bd9; }
-  button[aria-pressed="true"] { color: white; background: #164fca; border-color: #164fca; }
-  :focus-visible { outline: 3px solid #2662df; outline-offset: 4px; }
+  button { font: inherit; font-weight: 650; color: #166534; cursor: pointer; background: white; border: 1px solid #cddfd2; padding: 10px 22px; border-radius: 999px; }
+  button:hover { border-color: #15803d; }
+  button[aria-pressed="true"] { color: white; background: #166534; border-color: #166534; }
+  :focus-visible { outline: 3px solid #15803d; outline-offset: 4px; }
   .results { display: flex; align-items: baseline; gap: 12px; margin: 36px 0 16px; }
-  #count { color: #496083; font-size: .92rem; }
+  #count { color: #4a6353; font-size: .92rem; }
   #cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 16px; }
-  article, .empty { padding: 24px; border: 1px solid #dbe5f4; border-radius: 18px; background: white; }
-  article { box-shadow: 0 3px 10px #143b9109; }
-  .kind { display: inline-block; color: #1146b6; background: #eaf1ff; padding: 4px 10px; border-radius: 8px; font-size: .85rem; font-weight: 700; }
+  article, .empty { padding: 24px; border: 1px solid #dbe8de; border-radius: 18px; background: white; }
+  article { box-shadow: 0 3px 10px #16653409; }
+  .kind { display: inline-block; color: #166534; background: #e8f5eb; padding: 4px 10px; border-radius: 8px; font-size: .85rem; font-weight: 700; }
   h3 { margin: 14px 0 6px; font-size: 1.35rem; }
-  article p, .empty { color: #425675; line-height: 1.6; }
+  article p, .empty { color: #40594a; line-height: 1.6; }
   article p { margin: 0 0 16px; }
-  article a { color: #1146b6; font-size: .9rem; text-underline-offset: 3px; }
+  article a { color: #166534; font-size: .9rem; text-underline-offset: 3px; }
   .empty { grid-column: 1 / -1; margin: 0; }
 </style>
 </head>
