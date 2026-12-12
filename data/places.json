@@ -1,5 +1,5 @@
 {
-  "regions": ["서울", "부산", "강릉", "제주"],
+  "regions": ["서울", "부산", "강릉", "제주", "경상북도 경주시"],
   "places": [
     {
       "region": "서울",
@@ -84,6 +84,48 @@
       "desc": "조선시대 사대부의 생활을 엿보는 고택",
       "kind": "고택",
       "source": "https://m.korea.kr/news/policyNewsView.do?newsId=148914067"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "불국사",
+      "desc": "대웅전 앞에 다보탑과 석가탑이 서 있는 신라 사찰",
+      "kind": "사찰",
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "석굴암",
+      "desc": "인공 석굴 안에 신라 시대 본존불을 모신 석굴 사원",
+      "kind": "석굴 사원",
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "대릉원",
+      "desc": "천마총과 황남대총 등 신라 고분이 모여 있는 곳",
+      "kind": "고분군",
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "첨성대",
+      "desc": "신라 선덕여왕 때 돌을 쌓아 만든 문화유적",
+      "kind": "문화유적",
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "동궁과 월지",
+      "desc": "연못에 비치는 야경을 볼 수 있는 신라 별궁 터",
+      "kind": "궁궐터",
+      "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
+    },
+    {
+      "region": "경상북도 경주시",
+      "name": "황리단길",
+      "desc": "한옥과 카페, 식당이 모여 있는 황남동 골목길",
+      "kind": "거리",
+      "source": "https://www.gyeongju.go.kr/design/tour2019/file/HroadMap.pdf#page=1"
     }
   ]
 }
