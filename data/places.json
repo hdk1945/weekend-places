@@ -6,6 +6,7 @@
       "name": "경복궁",
       "desc": "근정전과 경회루가 있는 조선의 궁궐",
       "kind": "궁궐",
+      "indoor": false,
       "source": "https://korean.visitseoul.net/attractions/%EA%B2%BD%EB%B3%B5%EA%B6%81/KOP000072"
     },
     {
@@ -13,6 +14,7 @@
       "name": "북한산",
       "desc": "화강암 봉우리와 계곡이 이어지는 산",
       "kind": "산",
+      "indoor": false,
       "source": "https://sobaek.knps.or.kr/front/portal/visit/visitCourseMain.do?menuNo=7020092&parkId=121500"
     },
     {
@@ -20,6 +22,7 @@
       "name": "국립중앙박물관",
       "desc": "반가사유상 등 우리 문화유산을 전시하는 곳",
       "kind": "박물관",
+      "indoor": true,
       "source": "https://korean.visitseoul.net/attractions/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80_/433"
     },
     {
@@ -27,6 +30,7 @@
       "name": "남산서울타워",
       "desc": "남산 정상에서 서울을 내려다보는 전망대",
       "kind": "전망대",
+      "indoor": false,
       "source": "https://korean.visitseoul.net/attractions/%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C_/36"
     },
     {
@@ -34,6 +38,7 @@
       "name": "해운대해수욕장",
       "desc": "도심과 맞닿은 넓은 백사장",
       "kind": "해변",
+      "indoor": false,
       "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=322"
     },
     {
@@ -41,6 +46,7 @@
       "name": "태종대",
       "desc": "영도등대와 바다를 만나는 해안 공원",
       "kind": "공원",
+      "indoor": false,
       "source": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=258"
     },
     {
@@ -48,6 +54,7 @@
       "name": "감천문화마을",
       "desc": "파스텔빛 집과 골목 예술이 어우러진 마을",
       "kind": "마을",
+      "indoor": false,
       "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=365"
     },
     {
@@ -55,6 +62,7 @@
       "name": "해동용궁사",
       "desc": "기장 바닷가 바위 위에 자리한 사찰",
       "kind": "사찰",
+      "indoor": false,
       "source": "https://www.visitbusan.net/KR/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261"
     },
     {
@@ -62,6 +70,7 @@
       "name": "경포해변",
       "desc": "경포호와 동해 사이로 펼쳐진 백사장",
       "kind": "해변",
+      "indoor": false,
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=a99ff276-2e31-477f-a921-784c686b45bc"
     },
     {
@@ -69,6 +78,7 @@
       "name": "오죽헌",
       "desc": "율곡 이이가 태어난 조선시대 고택",
       "kind": "고택",
+      "indoor": false,
       "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=965c0d42-8d71-4153-a584-15eda720d694"
     },
     {
@@ -76,6 +86,7 @@
       "name": "정동진해변",
       "desc": "동해 일출로 이름난 해변",
       "kind": "해변",
+      "indoor": false,
       "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?big_area=32&big_category=A01&cotid=e42599c9-bac7-4f83-8a89-fe4b7464d90c&mid_category=A0101"
     },
     {
@@ -83,6 +94,7 @@
       "name": "강릉선교장",
       "desc": "조선시대 사대부의 생활을 엿보는 고택",
       "kind": "고택",
+      "indoor": false,
       "source": "https://m.korea.kr/news/policyNewsView.do?newsId=148914067"
     },
     {
@@ -90,6 +102,7 @@
       "name": "성산일출봉",
       "desc": "정상에서 분화구와 성산 앞바다를 내려다볼 수 있는 곳",
       "kind": "화산 지형",
+      "indoor": false,
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500349&menuId=DOM_000001719003000000"
     },
     {
@@ -97,6 +110,7 @@
       "name": "협재해수욕장",
       "desc": "밝은 모래사장 너머로 비양도가 보이는 해변",
       "kind": "해변",
+      "indoor": false,
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500697&menuId=DOM_000001718000000000"
     },
     {
@@ -104,6 +118,7 @@
       "name": "오설록 티뮤지엄",
       "desc": "녹차밭을 바라보며 차의 역사와 문화를 살펴볼 수 있는 곳",
       "kind": "박물관",
+      "indoor": true,
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500457&menuId=DOM_000001718007000000"
     },
     {
@@ -111,6 +126,7 @@
       "name": "불국사",
       "desc": "대웅전 앞에 다보탑과 석가탑이 서 있는 신라 사찰",
       "kind": "사찰",
+      "indoor": false,
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
     },
     {
@@ -118,6 +134,7 @@
       "name": "석굴암",
       "desc": "인공 석굴 안에 신라 시대 본존불을 모신 석굴 사원",
       "kind": "석굴 사원",
+      "indoor": false,
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
     },
     {
@@ -125,6 +142,7 @@
       "name": "대릉원",
       "desc": "천마총과 황남대총 등 신라 고분이 모여 있는 곳",
       "kind": "고분군",
+      "indoor": false,
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4729"
     },
     {
@@ -132,6 +150,7 @@
       "name": "첨성대",
       "desc": "신라 선덕여왕 때 돌을 쌓아 만든 문화유적",
       "kind": "문화유적",
+      "indoor": false,
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
     },
     {
@@ -139,6 +158,7 @@
       "name": "동궁과 월지",
       "desc": "연못에 비치는 야경을 볼 수 있는 신라 별궁 터",
       "kind": "궁궐터",
+      "indoor": false,
       "source": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4726"
     },
     {
@@ -146,6 +166,7 @@
       "name": "황리단길",
       "desc": "한옥과 카페, 식당이 모여 있는 황남동 골목길",
       "kind": "거리",
+      "indoor": false,
       "source": "https://www.gyeongju.go.kr/design/tour2019/file/HroadMap.pdf#page=1"
     }
   ]
